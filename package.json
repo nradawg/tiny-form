@@ -1,0 +1,22 @@
+{
+  "name": "tiny-form-schema",
+  "version": "0.1.0",
+  "description": "A schema validation engine from scratch in TypeScript — composable validators with TypeScript type inference, field-path errors, refinements, and safe parse. How Zod actually works, in ~250 lines.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "vitest run"
+  },
+  "keywords": ["validation", "schema", "zod", "type-inference", "forms", "build-your-own-x"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
